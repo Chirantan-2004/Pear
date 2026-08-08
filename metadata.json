@@ -1,0 +1,6 @@
+{
+  "name": "PEAR",
+  "description": "Peer Education & Academic Resources - Safe, privacy-first peer-to-peer student learning platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
